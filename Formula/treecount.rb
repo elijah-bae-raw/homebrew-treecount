@@ -1,8 +1,8 @@
 class Treecount < Formula
   desc "Directory tree with lines of code"
   homepage "https://github.com/elijah-bae-raw/treecount"
-  url "https://github.com/elijah-bae-raw/treecount/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0fc9ec7729ce346c2fe0438f37e3773426692f47f36eb097a4e322f6b99acb94"
+  url "https://github.com/elijah-bae-raw/treecount/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "20643262b5e0932bce34eed25642f0be695d7da8bc63fe8aadc99961f4b5e329"
   license "MIT"
   head "https://github.com/elijah-bae-raw/treecount.git", branch: "main"
 
